@@ -1,8 +1,8 @@
 # BCS504L Part A - Internship Portfolio (Jeevan U S)
 
-- **Student Name:** Jeevan U S
-- **USN:** 4PM24CS059
-- **Semester & Section:** 5th Semester, Section A, CSE
+- **Student Name:** Shreyas gowda t g
+- **USN:** 4PM24CS142
+- **Semester & Section:** 5th Semester, Section C, CSE
 - **Institution:** PES Institute of Technology and Management (PESITM), Shivamogga
 - **University Scheme:** VTU 2022 Scheme
 - **Theme:** Light Red (`#e05a5a` / `#fff5f5`)
